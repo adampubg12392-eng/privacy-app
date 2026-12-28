@@ -30,7 +30,7 @@ jobs:
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
               <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
               <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
-              <application android:icon="@drawable/icon" android:label="ستارة الخصوصية" android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+              <application android:icon="@drawable/icon" android:label="Privacy curtain" android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
                   <activity android:name=".MainActivity" android:exported="true">
                       <intent-filter>
                           <action android:name="android.intent.action.MAIN"/>
@@ -117,7 +117,7 @@ jobs:
                           new NotificationChannel("p", "Privacy", NotificationManager.IMPORTANCE_LOW));
                   startForeground(1, new Notification.Builder(this, "p")
                           .setSmallIcon(android.R.drawable.ic_secure)
-                          .setContentTitle("ستارة الخصوصية شغالة")
+                          .setContentTitle("Privacy curtain شغالة")
                           .setContentIntent(PendingIntent.getActivity(this, 0,
                                   new Intent(this, MainActivity.class), PendingIntent.FLAG_IMMUTABLE))
                           .build());
